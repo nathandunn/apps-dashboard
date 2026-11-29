@@ -625,5 +625,23 @@
       "battle"
     ],
     "new": true
+  },
+  {
+    "name": "Communion of Saints",
+    "slug": "communion-of-saints",
+    "short": "A hot-seat card table of saints, angels and sacraments, with computer players that have temperaments.",
+    "desc": "A custom card set on Magic rules: 192 cards of saints, martyrs, Doctors of the Church, the Trinity, the Apostles, Our Lady, the seven Sacraments and holy places, with public-domain art from Wikimedia Commons. Two to four seats share one device; each is a person or a computer. Computers come as The Crusader, The Abbot, The Inquisitor, The Mendicant or The Scholar, each with Zeal, Prudence, Ambition and Wrath sliders. The table moves cards, tracks life and resolves combat from power, toughness and keywords; other card text is applied by the players. Every card can be browsed and searched. The same set ships as a Cockatrice custom set.",
+    "url": "https://communion-of-saints.apps.precogsoftwareservices.com",
+    "repo": "https://github.com/nathandunn/communion-of-saints",
+    "status": "live",
+    "updated": "2026-11-29T17:10:00Z",
+    "tags": [
+      "cards",
+      "ai",
+      "personalities",
+      "hot-seat",
+      "turn-based"
+    ],
+    "new": true
   }
 ]
