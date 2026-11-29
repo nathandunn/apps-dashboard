@@ -7,7 +7,7 @@
     "url": "https://mana-economist.apps.precogsoftwareservices.com",
     "repo": "https://github.com/nathandunn/mana-economist",
     "status": "live",
-    "updated": "2026-11-29T17:05:00Z",
+    "updated": "2026-11-29T17:15:00Z",
     "new": true,
     "tags": [
       "game",
@@ -16,7 +16,7 @@
       "economics",
       "cards"
     ],
-    "version": "0.1.1"
+    "version": "0.2.0"
   },
   {
     "slug": "broadside-bots",
