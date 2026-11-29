@@ -1,5 +1,24 @@
 [
   {
+    "slug": "mana-economist",
+    "name": "Mana Economist",
+    "short": "Run an economy built from Magic cards: fix prices, set tariffs, print money. Play it yourself, hot-seat, or watch AI economists.",
+    "desc": "An unofficial Magic: The Gathering fan game with its own rules. Five goods, one per colour; lands are resources, creatures labour, artifacts capital, enchantments institutions, instants and sorceries one-off shocks. Each turn you buy cards from a bazaar priced from real card prices and set policy: price ceilings and floors, tariffs, import quotas, subsidies, export bans, embargoes, tax and money printing. Play against six AI economist personalities with tunable sliders, share the device between several human players, or run all-AI games and a 300-game sweep. Browse every card in the set and what it does in the economy. Card data from Scryfall. Not affiliated with or endorsed by Wizards of the Coast.",
+    "url": "https://mana-economist.apps.precogsoftwareservices.com",
+    "repo": "https://github.com/nathandunn/mana-economist",
+    "status": "live",
+    "updated": "2026-11-29T01:45:00Z",
+    "new": true,
+    "tags": [
+      "game",
+      "simulation",
+      "ai",
+      "economics",
+      "cards"
+    ],
+    "version": "0.1.0"
+  },
+  {
     "slug": "broadside-bots",
     "name": "Broadside Bots",
     "short": "Pirates! meets the Mayflower meets the Oregon Trail, 1675. Trader, pirate, privateer or navy under four crowns; real-time 3D sea battles.",
