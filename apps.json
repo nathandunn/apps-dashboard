@@ -1,5 +1,23 @@
 [
   {
+    "slug": "life-path-sim",
+    "name": "Life Path Simulator",
+    "short": "The board game of life as a strategy lab: 2-6 players, preset types or hand-tuned strategies, play by hand or run thousands of games.",
+    "desc": "A strategy simulator inspired by the classic family board game of life. Each of 2-6 players gets a type (Opportunist, Scholar, Family first, High roller, Penny pincher, Chaos) or a custom strategy for every major event: college or career, stock, house, insurance, kids, night school, gambling, lawsuits and a safe or risky retirement. Tick Ask on any event to make that call by hand, hot-seat style, or run thousands of seeded games for win rates, score distributions and which random choices paid off.",
+    "url": "https://life-path-sim.apps.precogsoftwareservices.com",
+    "repo": "https://github.com/nathandunn/life-path-sim",
+    "status": "live",
+    "updated": "2026-11-29T17:08:00Z",
+    "new": true,
+    "tags": [
+      "game",
+      "simulation",
+      "ai",
+      "board game"
+    ],
+    "version": "0.2.0"
+  },
+  {
     "slug": "mana-economist",
     "name": "Mana Economist",
     "short": "Run an economy built from Magic cards: fix prices, set tariffs, print money. Play it yourself, hot-seat, or watch AI economists.",
